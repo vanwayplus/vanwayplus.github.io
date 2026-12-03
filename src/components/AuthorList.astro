@@ -7,8 +7,10 @@ interface Props {
 const { authors, class: className } = Astro.props;
 // Names rendered in bold inside the author list (the site owner, incl. alias).
 const ownerNames = ["Yufan Wei", "Evan Wei"];
-const isOwner = (name: string) =>
-    ownerNames.some((owner) => name.trim().toLowerCase() === owner.toLowerCase());
+const isOwner = (name: string) => {
+    const clean = name.replace(/[*†‡]+$/g, "").trim().toLowerCase();
+    return ownerNames.some((owner) => clean === owner.toLowerCase());
+};
 ---
 <p class:list={["author-list", className]}>
     {authors.map((author, i) => (

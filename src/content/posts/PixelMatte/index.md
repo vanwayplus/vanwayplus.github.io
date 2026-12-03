@@ -6,11 +6,11 @@ tags: [Diffusion Models, Image Matting, Computer Vision, Generative Models]
 image: 'https://white-yc.github.io/pixelmatte/static/images/teaser.jpg'
 coverFit: contain
 category: Research
-authors: [Baihan Yang, Xin Lin, Yufan Wei, Baiang Li, Yuheng Liu, Juanxi Tian, Xiaohui Xie, Truong Nguyen]
+authors: ["Baihan Yang*", "Xin Lin*", "Yufan Wei", "Baiang Li", "Yuheng Liu", "Juanxi Tian", "Xiaohui Xie", "Truong Nguyen†"]
 draft: false
 ---
 
-New preprint out (arXiv coming soon).
+New preprint out (arXiv coming soon). \* Equal contribution, † Corresponding author.
 
 <div class="paper-links">
 <a href="https://white-yc.github.io/pixelmatte/">Project Page</a>

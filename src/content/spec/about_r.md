@@ -11,6 +11,7 @@ I am **Yufan Wei**, a second-year Ph.D. student at <img src="/logos/ucsd.svg" al
 
 > ### <span class="md-sec-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg></span> What's New
 >
+> - **Nov 2026** — New preprint out: [**PixelMatte: High-Fidelity Image Matting with Pixel-Space Diffusion Transformers**](/posts/pixelmatte/) ([Project Page](https://white-yc.github.io/pixelmatte/)) — one-step pixel-space diffusion matting, 24–44% lower SAD & Grad error on P3M-500-NP and AM-2K!
 > - **Sep 2026** — New preprint out: [**CausalWM: Causal Chain-of-Thought Reasoning for Embodied World Model**](/posts/causalwm/) ([arXiv](https://arxiv.org/abs/2609.23184) · [Project Page](https://aetherlabsai.github.io/CausalWM/)) — #1 on the TriWorldBench leaderboard!
 > - **Jul 2026** — New preprint out: [**CD-LAM: Causally Debiased Latent Action Model**](/posts/cd-lam/) on [arXiv](https://arxiv.org/abs/2607.09185)!
 > - **Jul 2026** — Attended ACL in San Diego · Thrilled to attend NeurIPS in San Diego!
